@@ -86,6 +86,20 @@ A comprehensive PWA for managing spare parts inventory with stock tracking, sear
 
 ---
 
+### 5. 🌍 Learn Languages — تعلم اللغات مجانًا
+> **Free Language Learning Website — Arabic Interface**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdallaheldaly.github.io/Projects/learn-languages/)
+
+A free website that helps Arabic speakers learn English, German, Spanish, French, Swedish, Turkish and Japanese through everyday sentences. No sign-up required.
+
+**Key Features:**
+- 🎧 Listen to sentences and their pronunciation
+- ✅ Quizzes to test yourself
+- ⚡ Challenge mode
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
